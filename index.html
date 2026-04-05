@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Second Step</title>
+    <meta
+      name="description"
+      content="Second Step helps people experiencing homelessness take small steps toward stability through essential supplies, resource information, and human connection."
+    />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #ffffff;
+        color: #111111;
+        line-height: 1.6;
+      }
+      a { text-decoration: none; color: inherit; }
+      .container {
+        width: min(1100px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+      .hero {
+        padding: 90px 0 70px;
+        border-bottom: 1px solid #e5e5e5;
+      }
+      .tag {
+        display: inline-block;
+        border: 1px solid #d9d9d9;
+        border-radius: 999px;
+        padding: 8px 14px;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+      h1 {
+        font-size: clamp(40px, 7vw, 72px);
+        margin: 0;
+        line-height: 1.05;
+      }
+      .subtitle {
+        max-width: 760px;
+        font-size: 20px;
+        color: #4a4a4a;
+        margin-top: 20px;
+      }
+      .buttons {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .btn {
+        padding: 14px 22px;
+        border-radius: 16px;
+        font-weight: bold;
+        display: inline-block;
+      }
+      .btn-primary {
+        background: #111111;
+        color: white;
+      }
+      .btn-secondary {
+        border: 1px solid #d9d9d9;
+        background: white;
+      }
+      section {
+        padding: 70px 0;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 30px;
+      }
+      .card {
+        border: 1px solid #e5e5e5;
+        border-radius: 24px;
+        padding: 26px;
+        background: white;
+      }
+      .soft {
+        background: #f7f7f7;
+      }
+      h2 {
+        font-size: clamp(30px, 5vw, 44px);
+        margin: 0 0 12px;
+      }
+      h3 {
+        margin: 0 0 10px;
+        font-size: 24px;
+      }
+      p { margin: 0; }
+      ul {
+        margin: 18px 0 0;
+        padding-left: 20px;
+      }
+      li { margin-bottom: 10px; }
+      .step-number {
+        color: #666;
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 8px;
+      }
+      footer {
+        border-top: 1px solid #e5e5e5;
+        padding: 26px 0 40px;
+        color: #666;
+        font-size: 14px;
+      }
+      @media (max-width: 850px) {
+        .grid-3, .grid-2 {
+          grid-template-columns: 1fr;
+        }
+        .subtitle {
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <div class="tag">Community Outreach Initiative</div>
+        <h1>Second Step</h1>
+        <p class="subtitle">
+          Helping people experiencing homelessness take small steps toward stability
+          through essential supplies, resource information, and human connection.
+        </p>
+        <div class="buttons">
+          <a href="#mission" class="btn btn-primary">Learn More</a>
+          <a href="#help" class="btn btn-secondary">Get Involved</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="mission">
+      <div class="container grid-3">
+        <div class="card">
+          <h3>Our Mission</h3>
+          <p>
+            Second Step exists to support people facing homelessness with practical
+            essentials and clear next-step resources.
+          </p>
+        </div>
+        <div class="card">
+          <h3>What We Provide</h3>
+          <p>
+            Care kits with socks, water, snacks, hygiene items, and simple resource
+            cards that point to shelters, clinics, and support services.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Why It Matters</h3>
+          <p>
+            Small acts of support can create dignity, connection, and a real chance
+            for someone to take a step forward.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft">
+      <div class="container">
+        <h2>How It Works</h2>
+        <div class="grid-3" style="margin-top: 28px;">
+          <div class="card">
+            <div class="step-number">01</div>
+            <h3>Assemble</h3>
+            <p>
+              We put together simple, useful care kits focused on the items people
+              need most.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">02</div>
+            <h3>Connect</h3>
+            <p>
+              We hand out kits respectfully and create brief moments of human
+              connection and support.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">03</div>
+            <h3>Guide</h3>
+            <p>
+              Each kit includes resource information to help people find shelter,
+              healthcare, food, and recovery support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="help">
+      <div class="container grid-2">
+        <div>
+          <h2>How You Can Help</h2>
+          <ul>
+            <li>Donate socks, wipes, water, snacks, or hygiene supplies.</li>
+            <li>Help assemble care kits for local outreach.</li>
+            <li>Share local resource information that could support someone in need.</li>
+            <li>Volunteer during outreach days and help treat people with dignity.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Contact</h3>
+          <p style="color:#555; margin-top: 12px;">
+            Want to support Second Step or learn more? Reach out and help us expand
+            our local impact.
+          </p>
+          <div style="margin-top: 22px; color:#222;">
+            <p><strong>Email:</strong> yourname@example.com</p>
+            <p style="margin-top: 10px;"><strong>Instagram:</strong> @secondstepproject</p>
+            <p style="margin-top: 10px;"><strong>Location:</strong> San Diego, California</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">Second Step © 2026</div>
+    </footer>
+  </body>
+</html>
